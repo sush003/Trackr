@@ -1,0 +1,47 @@
+
+{
+  "manifest_version": 3,
+  "name": "Price Alerter",
+  "description": "A price alerter for different e-commerce websites.",
+  "version": "1.0",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://api.emailjs.com/"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.amazon.in/*",
+        "*://*.flipkart.com/*",
+        "*://*.myntra.com/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "images/16.png",
+    "48": "images/64.png",
+    "128": "images/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [ "images/16.png", "images/64.png", "images/128.png" ],
+      "matches": [ "*://*.amazon.in/*", "*://*.flipkart.com/*", "*://*.myntra.com/*" ]
+    }
+  ]
+}

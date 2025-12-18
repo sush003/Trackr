@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Price Alerter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="tab">
+    <button class="tablinks" id="trackNewAlertTab">Track New Alert</button>
+    <button class="tablinks" id="myAlertsTab">My Alerts</button>
+  </div>
+
+  <div id="TrackNewAlert" class="tabcontent">
+    <h1>Tracked Products</h1>
+    <div id="productList"></div>
+  </div>
+
+  <div id="MyAlerts" class="tabcontent">
+    <h1>My Alerts</h1>
+    <table id="alertsTable">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Initial Price</th>
+          <th>Current Price</th>
+          <th>Desired Price</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
